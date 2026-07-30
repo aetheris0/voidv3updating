@@ -28,5 +28,3 @@ Clean code, easy customization, frequent updates, and that premium feel you actu
 **Short version (for README header):**
 
 > **Void v3** — The slickest & a powerful Miniblox client. Glassmorphic UI, premium visuals, and a stacked module list. Look good. Play better.
-
-Would you like a longer README version, feature list, or screenshot suggestions too?
